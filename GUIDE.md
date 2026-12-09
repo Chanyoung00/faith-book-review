@@ -1,0 +1,45 @@
+# 신앙 서적 리뷰 — 매주 자동 제작·업로드 가이드 (새 양식, 2026-11-24~)
+
+사용자(Young)의 개인 유튜브 채널(UClahHFE6-r49em2pCfSrniQ) '신앙 서적 리뷰'. 사용자는 영어를 읽지 못하므로 사용자에게 보내는 모든 메시지는 한국어로 쓴다.
+
+## 일정·번호
+- 매주 **화요일 오후 9시(KST)** 한 편 전체 공개. 사용자가 명시적으로 요청한 상시 업로드이므로 매주 다시 묻지 않고 예약한다.
+- 번호 N = ((그 주 화요일(KST) − 2026-12-01)의 일수 // 7) + 1. (12/1 → #1, 12/8 → #2, 12/15 → #3, 12/22 → #4 …) 60 다음은 1로.
+- #1~#9는 이미 만들어 예약됨(v2/cards_01~09.py). 자동 작업은 #10부터. 이미 예약된 편은 다시 만들지 않는다.
+
+## 책 목록
+1 천로역정 The Pilgrim's Progress — 존 번연 / 2 고백록 Confessions — 아우구스티누스 / 3 그리스도를 본받아 The Imitation of Christ — 토마스 아 켐피스 / 4 순전한 기독교 Mere Christianity — C.S. 루이스 / 5 나를 따르라 The Cost of Discipleship — 디트리히 본회퍼 / 6 하나님의 임재 연습 The Practice of the Presence of God — 로렌스 형제 / 7 기독교강요 Institutes of the Christian Religion — 장 칼뱅 / 8 그리스도인의 자유 On the Freedom of a Christian — 마르틴 루터 / 9 그리스도인의 완전 A Plain Account of Christian Perfection — 존 웨슬리 / 10 하나님을 아는 지식 Knowing God — J.I. 패커 / 11 그리스도의 십자가 The Cross of Christ — 존 스토트 / 12 하나님을 추구함 The Pursuit of God — A.W. 토저 / 13 영적 훈련과 성장 Celebration of Discipline — 리처드 포스터 / 14 탕자의 귀향 The Return of the Prodigal Son — 헨리 나우웬 / 15 스크루테이프의 편지 The Screwtape Letters — C.S. 루이스 / 16 신도의 공동생활 Life Together — 본회퍼 / 17 겸손 Humility — 앤드류 머레이 / 18 주님은 나의 최고봉 My Utmost for His Highest — 오스왈드 챔버스 / 19 탕부 하나님 The Prodigal God — 팀 켈러 / 20 놀라운 하나님의 은혜 What's So Amazing About Grace? — 필립 얀시 / 21 기도의 능력 Power Through Prayer — E.M. 바운즈 / 22 죄 죽이기 The Mortification of Sin — 존 오웬 / 23 참 목자상 The Reformed Pastor — 리처드 백스터 / 24 신앙감정론 Religious Affections — 조나단 에드워즈 / 25 팡세 Pensées — 블레즈 파스칼 / 26 정통 Orthodoxy — G.K. 체스터턴 / 27 상처 입은 치유자 The Wounded Healer — 헨리 나우웬 / 28 하나님의 모략 The Divine Conspiracy — 달라스 윌라드 / 29 한 길 가는 순례자 A Long Obedience in the Same Direction — 유진 피터슨 / 30 고통의 문제 The Problem of Pain — C.S. 루이스 / 31 거룩 Holiness — J.C. 라일 / 32 목회자 후보생들에게 Lectures to My Students — 찰스 스펄전 / 33 설교와 설교자 Preaching and Preachers — 마틴 로이드 존스 / 34 하나님을 기뻐하라 Desiring God — 존 파이퍼 / 35 주는 나의 피난처 The Hiding Place — 코리 텐 붐 / 36 영광의 문 Through Gates of Splendor — 엘리자베스 엘리엇 / 37 허드슨 테일러의 영적 비밀 Hudson Taylor's Spiritual Secret — 하워드 테일러 부부 / 38 거기 계시는 하나님 The God Who Is There — 프랜시스 쉐퍼 / 39 희망의 신학 Theology of Hope — 위르겐 몰트만 / 40 로마서 강해 The Epistle to the Romans — 칼 바르트 / 41 하나님의 나그네 된 백성 Resident Aliens — 하우어워스·윌리몬 / 42 예수의 정치학 The Politics of Jesus — 존 하워드 요더 / 43 다원주의 사회에서의 복음 The Gospel in a Pluralist Society — 레슬리 뉴비긴 / 44 부랑아 복음 The Ragamuffin Gospel — 브레넌 매닝 / 45 상한 갈대 The Bruised Reed — 리처드 십스 / 46 회개 The Doctrine of Repentance — 토마스 왓슨 / 47 죄인 괴수에게 넘치는 은혜 Grace Abounding to the Chief of Sinners — 존 번연 / 48 헤아려 본 슬픔 A Grief Observed — C.S. 루이스 / 49 사랑의 원자탄 — 안용준(손양원 목사 이야기) / 50 옥중서신 Letters and Papers from Prison — 본회퍼 / 51 영혼의 어두운 밤 Dark Night of the Soul — 십자가의 요한 / 52 영혼의 성 The Interior Castle — 아빌라의 테레사 / 53 성육신에 관하여 On the Incarnation — 아타나시우스 / 54 제자도 The Radical Disciple — 존 스토트 / 55 기도 Prayer — 팀 켈러 / 56 침묵 Silence — 엔도 슈사쿠 / 57 그리스도인의 삶 Golden Booklet of the True Christian Life — 장 칼뱅 / 58 하나님의 도성 The City of God — 아우구스티누스 / 59 사막 교부들의 금언 Sayings of the Desert Fathers / 60 천국과 지옥의 이혼 The Great Divorce — C.S. 루이스
+(한국어 번역서 제목은 WebSearch로 가장 널리 쓰이는 제목을 확인.)
+
+## 형식 (기독교 사상사·딜레마 시리즈와 같은 양식 — 사용자 결정)
+- 2K 2560×1440, 4~5분(카드 합계 260~290초), 음성 없이 자막 + 낮은 오르골 찬송가.
+- 전체 화면 사진(어둡고 차분한 시네마 톤, 천천히 확대/축소) + 카드 1장 = 1문장(한국어 위, 영어 아래, 가운데).
+- 왼쪽 위 "신앙 서적 리뷰 #N", 오른쪽 위 책 제목, 아래 읽기 진행 바(열며 · 책과 저자 · (내용) · 남긴 것 · 묻다). 포인트색 하늘빛.
+- **3번째 카드 = 원어 원본 책**(kind "book", bg "ORIG"): 초판 표지/속표지, 옛 원어 필사본·인쇄본 등 퍼블릭 도메인 이미지를 위키미디어(upload.wikimedia.org 썸네일 URL, User-Agent 지정)에서 받아 img/NN/orig.jpg 로. 저작권이 남은 현대 책(1929년 이후)은 원본 표지를 쓰지 않고 fallback 사진을 쓴다.
+- 구성(약 38~42장): 열며 질문 2장 → 원본 책 → 제목 → 책 소개·읽는 법 → 저자·배경 → 내용(라벨 카드 3~4개로 구간 나눔) → 책 속 한 문장(퍼블릭 도메인 번역만, 현대 책은 내 말로 요약) → 이 책이 남긴 것 → 공정한 비판 2장 → 마무리 질문(final) 1~2장 → 다음 편 라벨.
+- 예시: v2/cards_01.py ~ cards_03.py 를 그대로 본떠 cards_NN.py 를 쓴다.
+
+## 1. 조사
+WebSearch로 저자·집필 배경·연도·핵심 내용을 2~4개 출처로 확인. 확인 안 된 사실은 쓰지 않음. 교단별 해석 차이는 공정하게.
+
+## 2. 사진
+- mcp__Unsplash__search_photos(orientation "landscape", per_page 3) → 장면을 그대로 보여 주는 사진만, 12~15장. 실제 인물 얼굴·브랜드·로고 금지. 고른 사진마다 download_asset → url에 &w=3840 붙여 curl로 img/NN/이름.jpg. CREDITS에 작가명.
+
+## 3. 음악
+- make_review.py(저장소 루트)의 music()을 그대로 사용(코드 수정 금지). /home/claude/make_review.py 로 복사해 둘 것(make_book.py가 거기서 불러옴).
+- 편마다 다른 찬송가: #1 amazing_grace, #2 doxology, #3 jesus_loves_me, #4 joyful, #5 silent_night, #6 adeste, #7 antioch, #8 feste_burg, #9 azmon. 이후 HYMNS에 안 쓴 곡이 없으면 가장 오래전 곡을 "transpose": -2 로 쓰고 "새 찬송가 곡 추가가 필요해요"라고 알림. seed = N.
+
+## 4. 영상 만들기
+- 작업 폴더 /home/claude/bookv2/ 에 v2/make_book.py, cards_NN.py, img/NN/ 를 둔다.
+- `python3 make_book.py cards_NN.py --frames` → work NN/prev*.jpg 중 원본 책·제목·라벨·가장 긴 문장 카드를 Read로 확인(글자 넘침·겹침).
+- `python3 make_book.py cards_NN.py /home/claude/review_v2_NN.mp4` (run_in_background, timeout 넉넉히; 2코어에서 30~40분). 95,000,000바이트 이하여야 함.
+- 썸네일: `python3 v2/make_thumb.py N "제목" "훅 1줄\n훅 2줄" "저자  ·  연도" img/NN/사진.jpg /home/claude/thumb_NN.jpg 0.5` → Read로 확인.
+- SendUserFile로 영상을 사용자에게도 보냄(한국어 캡션 한 줄).
+
+## 5. 업로드 (GitHub → vidIQ → YouTube)
+1) 저장소에 current.mp4, thumb.jpg 교체 후 orphan 커밋 강제 push(저장소를 작게 유지), raw URL 확인.
+2) vidiq_video_upload(url raw current.mp4) → uploadId, vidiq_upload_image(image raw thumb.jpg) → imageId.
+3) vidiq_social_post_draft_create: YouTube, title "『제목』 저자 | English Title Review | 신앙 서적 리뷰 #N", privacyStatus public, categoryId 27, thumbnailImageId, tags 8~12개, publishAt "그 주 화요일T21:00:00+09:00". 설명: 한 줄 소개(한/영) + 📚 줄 + 다루는 내용 4~5줄 + "매주 화요일 오후 9시, 신앙의 고전 한 권. A Christian classic every Tuesday at 9 PM (KST)." + 다음 책 + 🎵 배경음악 + 원본 이미지 출처 + Photos: Unsplash(작가들) + 해시태그.
+4) vidiq_social_post_publish → 45초 뒤 vidiq_social_post_status.
+5) 실패: 하루 3개 업로드 한도 오류면 같은 영상을 다시 만들지 말고 다음 날 17:05 KST에 같은 postId를 다시 게시하도록 send_later(그때 draft_update로 publishAt을 다시 넣은 뒤 게시 — 실패하면 예약 시각이 지워짐). 두 번 올리지 않는다.
+6) 성공하면 한국어로 "신앙 서적 리뷰 #N 『제목』이 화요일 오후 9시 공개로 예약됐어요 / 링크" 알림.
